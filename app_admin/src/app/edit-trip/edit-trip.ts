@@ -25,15 +25,16 @@ export class EditTrip implements OnInit{
   ) {}
 
   ngOnInit(): void {
-    
-    // Retrieve stashed trip ID
-  let tripCode = localStorage.getItem("tripCode");
-  if (!tripCode) 
-  {
-    alert("Something wrong, couldn't find where I stashed tripCode!");
-    this.router.navigate(['']);
-    return;
-  }
+
+      // Retrieve stashed trip ID
+    let tripCode = localStorage.getItem("tripCode");
+    if (!tripCode) 
+    {
+        alert("Something wrong, couldn't find where I stashed tripCode!");
+        this.router.navigate(['']);
+        return;
+    }
+
 
 
     console.log('EditTrip::ngOnInit');
